@@ -1,44 +1,52 @@
 # Hi, I'm Richard Hagenah 👋
 
-I'm a Front-End Software Engineer with 3+ years of professional experience building and maintaining an enterprise React and Redux application.
+I'm a Front-End Software Engineer with 3 and a half years of professional experience developing and maintaining an enterprise web application using React, JavaScript, and Redux.
 
-Most recently, I worked on an enterprise application serving 12K+ New York Life agents, where I developed React and Redux features, resolved production and non-production issues, and collaborated with QA and business stakeholders in an Agile environment.
+At New York Life, I contributed to an application serving over 12,000 agents. My experience includes developing reusable UI components, integrating REST APIs, managing application state, integrating Storyblok CMS, maintaining shared styling through Storybook, and resolving production and non-production issues.
+
+I'm currently open to fully remote frontend software engineering, React development, and UI engineering opportunities.
 
 ## Featured Projects
 
 ### [Stock Dashboard](https://github.com/Richie1136/stock-dashboard)
 
-A full-stack financial research dashboard built with React, Python, and Flask. Features stock, ETF, and mutual fund search, financial metrics, interactive price charts, company news, earnings data, and a watchlist.
+A full-stack financial research dashboard built with React, Python, and Flask.
 
-### [NBA Basketball Stats App](https://github.com/Richie1136/Basketball-app-react.js)
+- Stock, ETF, and mutual fund search
+- Dynamic company and fund overviews
+- Asset-specific financial metrics
+- Interactive price charts with multiple time ranges
+- Company news for individual stocks
+- Top 10 fund holdings with portfolio weight percentages
+- Conditional rendering based on investment type
+- Earnings data
+- Watchlist functionality
 
-A full-stack basketball application built with React and Flask that allows users to explore NBA teams, rosters, standings, player information, and career statistics.
+### [NBA Basketball Stats App](https://basketball-app-react-js.vercel.app)
+
+
+[View Source Code](https://github.com/Richie1136/Basketball-app-react.js)
+
+A full-stack basketball statistics application built with React and Flask.
+
+- NBA teams and rosters
+- Team standings and conference filtering
+- Player information and statistics
+- Career statistics and averages
 
 ## Technical Skills
 
 ### Professional Experience
 
-* React
-* Redux
-* JavaScript
-* HTML and CSS
-* Material UI (MUI)
-* Vite
-* Storybook
-* Storyblok
-* REST APIs
-* Git and GitHub
+- **Frontend:** React, JavaScript, Redux, HTML5, CSS, Material UI
+- **Tools:** Vite, Storybook, Storyblok, Git, GitHub
+- **Development:** REST APIs, State Management, Responsive Web Design, Debugging, CI/CD, Agile/Scrum
 
 ### Personal Project Technologies
 
-* React
-* JavaScript
-* Python
-* Flask
-* Vite
-* HTML and CSS
-* REST APIs
-* Git and GitHub
+- **Frontend:** React, JavaScript, HTML5, CSS, Vite
+- **Backend:** Python, Flask, REST APIs
+- **Tools:** Git, GitHub
 
 ## Currently Learning
 
